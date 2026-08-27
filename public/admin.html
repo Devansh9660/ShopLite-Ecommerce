@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShopLite Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>Admin Dashboard</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Manage Products</h2>
+        <form id="product-form">
+            <input type="text" id="pname" placeholder="Name" required>
+            <input type="text" id="pdesc" placeholder="Description">
+            <input type="number" id="pprice" placeholder="Price" required>
+            <input type="number" id="pstock" placeholder="Stock" required>
+            <input type="number" id="pcategory" placeholder="Category ID" required>
+            <input type="text" id="pimage" placeholder="Image URL">
+            <button type="submit">Add Product</button>
+        </form>
+
+        <div id="admin-products"></div>
+
+        <h2>Orders</h2>
+        <div id="admin-orders"></div>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShopLite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>ShopLite</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="admin.html">Admin</a></li>
+            <li><a href="#" onclick="openCart()">Cart</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <h2>Simple shopping. Smart inventory.</h2>
+        <input type="text" id="search" placeholder="Search products...">
+        <select id="category"></select>
+        <button onclick="loadProducts()">Search</button>
+    </header>
+
+    <main>
+        <div id="product-grid"></div>
+    </main>
+
+    <section id="cart-section" class="hidden">
+        <h2>Your Cart</h2>
+        <div id="cart-items"></div>
+        <p id="cart-total"></p>
+        <form id="checkout-form">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="address" placeholder="Address" required>
+            <button type="submit">Checkout</button>
+        </form>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
